@@ -7,7 +7,7 @@ If you're looking to customize or modify the behavior of `@asymmetrik/node-fhir-
 `node-fhir-server-mongo`: git clone https://github.com/Asymmetrik/node-fhir-server-mongo.git
 
 ### 2. Implement local `node-fhir-server-core` customizations
-Make whatever modifications you need to the server and associated controllers and resources to your local copy of `node-fhir-server-core`
+Make whatever modifications you need to the server and associated controllers and resources to your local copy of `node-fhir-server-core`. For example, this process was tested by making edits to the `.toJSON()` method in the patient resource class at `./node-fhir-server-core/src/server/resources/4_0_0/schemas/patient.js`.
 
 ### 3. Add custom `node-fhir-server-core` to your `node-fhir-server-mongo` implementation
 You'll need to change the dependencies in `./node-fhir-server-mongo/package.json`.
